@@ -537,7 +537,7 @@
 	
 	
 	
-		<!-- used by: T-47 Airspeeder -->
+		<!-- used by: T-47 Airspeeder, CloakShape -->
 	<ThingDef ParentName="SWCPStarfighterBullet_StrikeAIAVAA_lightBASE">
 		<defName>SWCPStarfighterBullet_StrikeAIAVAAlight_red</defName>
 		<graphicData>
@@ -561,7 +561,7 @@
 		</graphicData>
 	</ThingDef>
 	
-		<!-- used by: TIE Fighter, TIE Bomber, DX-10 -->
+		<!-- used by: TIE Fighter, TIE Bomber, Naboo N-1, DX-10 -->
 	<ThingDef ParentName="SWCPStarfighterBullet_StrikeAIAVAA_lightdualBASE">
 		<defName>SWCPStarfighterBullet_StrikeAIAVAAlight_dualgreen</defName>
 		<graphicData>
