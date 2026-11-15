@@ -649,6 +649,8 @@
 	
 	
 	
+	
+	
 	<SoundDef>
 		<defName>kotorsound_DC15aRifle</defName>	
 		<context>MapOnly</context>
@@ -1055,6 +1057,11 @@
 	
 	
 	
+	
+	
+	
+	
+	
 	<SoundDef>
 		<defName>kotorsound_AATgun_quiet</defName>	
 		<context>MapOnly</context>
@@ -1081,6 +1088,34 @@
 	</SoundDef>
 	
 	
+	
+	
+	
+	
+	<SoundDef>
+		<defName>kotorsound_Valken38x</defName>	
+		<context>MapOnly</context>
+		<eventNames />	
+		<maxSimultaneous>1</maxSimultaneous>	
+		<subSounds>
+			<li>
+				<grains>
+					<li Class="AudioGrain_Clip">
+						<clipPath>kotorblasters/EaWX/Valken_Fire</clipPath>
+					</li>
+				</grains>	
+				<volumeRange>
+				<min>45</min>
+				<max>45</max>
+				</volumeRange>
+				<pitchRange>
+					<min>0.8</min>
+					<max>1.2</max>
+				</pitchRange>
+				<sustainLoop>False</sustainLoop>
+			</li>
+		</subSounds>
+	</SoundDef>
 	
 	<SoundDef>
 		<defName>kotorsound_DLT18rifle</defName>	
